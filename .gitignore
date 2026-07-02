@@ -1,0 +1,11 @@
+# generated output
+*.pdf
+__pycache__/
+.DS_Store
+
+# your real, filled-in copies stay local — only the .example files are tracked
+cv-kit/skills_truth.md
+cv-kit/master_cv.html
+cv-kit/sources.md
+# per-job role folders (each holds a jd.md + generated cv)
+cv-kit/*/
